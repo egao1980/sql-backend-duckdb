@@ -1,2 +1,8 @@
 *.fasl
 cl-repo.lock
+.cl-repository/
+.qlot/
+*.dx64fsl
+*.lx64fsl
+*.wx64fsl
+.DS_Store
