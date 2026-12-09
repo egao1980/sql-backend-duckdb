@@ -1,7 +1,7 @@
 (defsystem "sql-backend-duckdb"
   :version "0.1.0"
   :description "sql-protocol backend — DuckDB via cl-stack-duckdb (:driver :duckdb)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "sql-protocol" "0.2.0") "cl-stack-duckdb" "bordeaux-threads" "trivial-garbage")
   :serial t
